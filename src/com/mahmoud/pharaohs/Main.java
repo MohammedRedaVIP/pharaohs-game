@@ -178,7 +178,8 @@ public class Main extends Activity {
             }
         }
 
-        private void draw(Canvas canvas) {
+        @Override
+        public void draw(Canvas canvas) {
             paint.setColor(Color.parseColor("#F5DEB3"));
             canvas.drawRect(0, 0, canvasWidth, canvasHeight, paint);
 
